@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rail Traffic Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="dashboard-header">
+    <span class="dashboard-title"><i class="fas fa-train"></i> Rail Traffic Dashboard</span>
+    <span id="datetime" class="dashboard-datetime"></span>
+    <nav class="horizontal-menu">
+      <a href="maps.html"><i class="fas fa-map-marked-alt"></i> Map</a>
+      <a href="alerts.html"><i class="fas fa-exclamation-triangle"></i> Alerts</a>
+      <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </nav>
+  </div>
+  <div class="dashboard-main">
+    <div class="dashboard-panel" id="recommendation-panel">
+      <h2><i class="fas fa-lightbulb"></i> AI Recommendations to Controller</h2>
+      <div id="recommendation-box"></div>
+    </div>
+    <div class="dashboard-panel" id="train-details-panel">
+      <h2><i class="fas fa-info-circle"></i> Train Details</h2>
+      <div id="train-details-list"></div>
+    </div>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+</html>

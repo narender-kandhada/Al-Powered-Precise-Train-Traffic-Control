@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #2c5364);
+  color: #e0e0e0;
+}
+
+header {
+  padding: 22px;
+  text-align: center;
+  background: rgba(15, 32, 39, 0.90);
+  font-size: 2rem;
+}
+
+#map {
+  width: 90vw;
+  height: 70vh;
+  margin: 40px auto;
+  border-radius: 16px;
+  box-shadow: 0 2px 24px #0004;
+  border: 3px solid #17233b;
+}

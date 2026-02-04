@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(125deg, #232526, #414345);
+  color: #fff;
+}
+
+header {
+  padding: 18px;
+  text-align: center;
+  background: rgba(35,37,38,0.95);
+  font-size: 2rem;
+}
+
+#alertsList {
+  list-style: none;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 0;
+}
+
+#alertsList li {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  margin: 18px 0;
+  padding: 22px;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 14px #0005;
+  letter-spacing: 1px;
+}

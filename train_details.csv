@@ -1,0 +1,6 @@
+train_no,train_name,source,destination,departure,arrival,status,location,priority
+101,Express Alpha,Mumbai,Delhi,08:00 AM,08:00 PM,On Time,Junction X,High
+205,Freight Bravo,Chennai,Kolkata,10:30 AM,11:45 PM,Delayed,Station A,Low
+309,Local Charlie,Delhi,NCR,06:00 AM,07:30 AM,On Time,Station B,Medium
+412,Metro Delta,Bengaluru,Mysore,09:00 AM,11:00 AM,On Time,Junction Y,High
+518,Superfast Echo,Ahmedabad,Pune,07:15 AM,03:45 PM,Delayed,Station C,Low
